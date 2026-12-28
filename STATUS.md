@@ -1,0 +1,6 @@
+# waterdamagecoppelltx.com — Release Status
+
+- Tracking Sheet: https://docs.google.com/spreadsheets/d/1HySMR4TQFbC-u6_lC-aDMA0V5Et1HVv64OIh9OEyVeI/edit
+- Live (8): npm, PyPI, crates.io, pub.dev, RubyGems, Docker Hub, Hugging Face Space, ClawHub
+- Rate-limited: GitHub (5 repos queued for retry after secondary rate limit)
+- Browser Kits: prepared locally; see the site's browser-kits INDEX.md

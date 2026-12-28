@@ -16,3 +16,6 @@
 - **deps.dev** — https://deps.dev/npm/drying-time-estimator/1.0.0 -> https://waterdamagecoppelltx.com/
 - **ecosyste.ms** — https://packages.ecosyste.ms/registries/npmjs.org/packages/drying-time-estimator -> https://waterdamagecoppelltx.com/
 - **Context7** — Skipped. Repo-based Context7 pages drop the site link; needs llms.txt on the site.
+
+## Pending Review
+- **Firefox Add-ons** — https://addons.mozilla.org/en-US/firefox/addon/slab-leak-detector-meter-test/ — Pending Review. Homepage and support set to site homepage.

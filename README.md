@@ -6,6 +6,10 @@ For local emergency drying and daily moisture monitoring, visit [water damage re
 
 > **Disclaimer:** Outputs are general planning estimates based on IICRC S500-style drying principles and the EPA 24–48 hour mold prevention window. They are not a substitute for an on-site moisture-meter inspection or a professional restoration assessment, and make no health or insurance coverage guarantees.
 
+## Try it in your browser
+
+Open `web/index.html` in any browser. No install and no sign-up; everything runs locally. Enter the affected area, loss class, water category, material, indoor humidity and temperature, and drying setup to see estimated drying days, a day-by-day plan and mold-window alert. It uses the same calculation logic as the npm and PyPI packages (`web/calc.js`).
+
 ## What It Calculates
 
 - **Estimated drying window (min–max days)** from affected area (sq ft), IICRC loss class (1–4), primary wet material, indoor relative humidity (%), ambient temperature (°F), and drying setup (`diy_fans`, `home_dehumidifier`, `pro_lgr`).

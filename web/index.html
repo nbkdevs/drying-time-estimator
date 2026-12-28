@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Water Damage Drying-Time Estimator</title>
+<link rel="stylesheet" href="style.css">
+<style>:root{--accent:#b45309;--accent-soft:#fdf3e7;--ink:#1f242d}</style>
+</head>
+<body>
+<header class="top"><div class="logo">DT</div><div><h1>Water Damage Drying-Time Estimator</h1><div class="sub">Structural drying days · daily humidity targets · mold-window alert</div></div></header>
+<main>
+  <section class="card">
+    <h2>Describe the wet area</h2>
+    <p class="hint">Pick the wettest material that still needs to dry. Estimates assume extraction of standing water is done.</p>
+    <div class="grid2">
+      <label class="field">Affected area (sq ft)<input id="area" type="number" value="420" min="1" step="10"></label>
+      <label class="field">Loss class (how wet)
+        <select id="cls">
+          <option value="1">Class 1 · small area, little water</option>
+          <option value="2" selected>Class 2 · whole room floor, lower walls wet</option>
+          <option value="3">Class 3 · walls, ceiling or insulation wet</option>
+          <option value="4">Class 4 · hardwood, plaster or concrete soaked</option>
+        </select>
+      </label>
+      <label class="field">Water category
+        <select id="cat">
+          <option value="1">Category 1 · clean supply water</option>
+          <option value="2">Category 2 · gray water (appliance, overflow)</option>
+          <option value="3">Category 3 · black water (sewage, flood)</option>
+        </select>
+      </label>
+      <label class="field">Main wet material
+        <select id="mat">
+          <option value="tile_vinyl">Tile / vinyl</option>
+          <option value="carpet_no_pad">Carpet without pad</option>
+          <option value="drywall" selected>Drywall</option>
+          <option value="carpet_with_pad">Carpet with pad</option>
+          <option value="hardwood">Hardwood</option>
+          <option value="concrete_slab">Concrete slab</option>
+          <option value="plaster">Plaster</option>
+        </select>
+      </label>
+      <label class="field">Indoor humidity (%)<input id="rh" type="number" value="62" min="10" max="100"></label>
+      <label class="field">Indoor temperature (°F)<input id="temp" type="number" value="74" min="35" max="110"></label>
+      <label class="field full">Drying equipment
+        <select id="setup">
+          <option value="pro_lgr" selected>Professional LGR dehumidifiers + air movers</option>
+          <option value="home_dehumidifier">Home dehumidifier + fans</option>
+          <option value="diy_fans">Fans only</option>
+        </select>
+      </label>
+    </div>
+  </section>
+  <section class="card" id="results" aria-live="polite"></section>
+</main>
+<footer>Drying help for homeowners: <a href="https://waterdamagecoppelltx.com/">water damage restoration Coppell</a>. Estimates only; not a substitute for an on-site moisture-meter inspection.</footer>
+<script src="calc.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

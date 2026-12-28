@@ -1,0 +1,30 @@
+{
+  "name": "drying-time-estimator",
+  "version": "1.0.0",
+  "description": "Estimate structural drying days, daily moisture checkpoints, and mold-window alerts after home water damage.",
+  "main": "src/index.js",
+  "bin": {
+    "drying-time-estimator": "bin/cli.js"
+  },
+  "scripts": {
+    "test": "node --test test/estimator.test.js"
+  },
+  "keywords": [
+    "water-damage",
+    "structural-drying",
+    "drying-time",
+    "dehumidifier",
+    "restoration",
+    "moisture"
+  ],
+  "author": "Water Damage Restoration Coppell",
+  "license": "MIT",
+  "homepage": "https://waterdamagecoppelltx.com/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nbkdevs/drying-time-estimator.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

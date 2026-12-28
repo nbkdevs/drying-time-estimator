@@ -19,3 +19,7 @@
 
 ## Pending Review
 - **Firefox Add-ons** — https://addons.mozilla.org/en-US/firefox/addon/slab-leak-detector-meter-test/ — Pending Review. Homepage and support set to site homepage.
+- **Product Hunt** — https://www.producthunt.com/products/water-damage-drying-time-estimator — Pending Review. Scheduled for Dec 30, 2026 at 1:01 PM PKT.
+
+## Newly live
+- **Peerlist** — https://peerlist.io/nbkdevs/project/water-damage-dryingtime-estimator — Live -> https://waterdamagecoppelltx.com/

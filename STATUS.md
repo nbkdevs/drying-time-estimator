@@ -24,3 +24,6 @@
 
 ## Newly live
 - **Peerlist** — https://peerlist.io/nbkdevs/project/water-damage-dryingtime-estimator — Live -> https://waterdamagecoppelltx.com/
+
+## Skipped
+- **Chrome Web Store theme** — Skipped. Skipped; Chrome themes are not relevant enough

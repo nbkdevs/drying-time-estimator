@@ -14,5 +14,5 @@
 - **npmx.dev** — https://npmx.dev/package/drying-time-estimator -> https://waterdamagecoppelltx.com/
 - **PkgStats** — https://pkgstats.com/pkg:drying-time-estimator -> https://waterdamagecoppelltx.com/
 - **deps.dev** — https://deps.dev/npm/drying-time-estimator/1.0.0 -> https://waterdamagecoppelltx.com/
-- **ecosyste.ms** — not logged: the package page does not show the site link.
+- **ecosyste.ms** — https://packages.ecosyste.ms/registries/npmjs.org/packages/drying-time-estimator -> https://waterdamagecoppelltx.com/
 - **Context7** — Skipped. Repo-based Context7 pages drop the site link; needs llms.txt on the site.

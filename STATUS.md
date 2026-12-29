@@ -24,6 +24,7 @@
 - **Amazon Appstore** — Under-Slab Leak Test — Pending Review (no ASIN yet); website https://waterdamagecoppelltx.com/, privacy /privacy/
 
 ## Newly live
+- **Packagist** — https://packagist.org/packages/coppellwater/water-damage-repair-cost — Live -> https://waterdamagecoppelltx.com/pricing/
 - **Bitbucket** — https://bitbucket.org/nbkdevs/slab-leak-detector — Live -> https://waterdamagecoppelltx.com/
 - **Codeberg** — https://codeberg.org/nbkdevs/structural-drying-calculator — Live -> https://waterdamagecoppelltx.com/service/structural-drying/
 - **Peerlist** — https://peerlist.io/nbkdevs/project/water-damage-dryingtime-estimator — Live -> https://waterdamagecoppelltx.com/

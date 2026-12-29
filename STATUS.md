@@ -2,7 +2,7 @@
 
 - Tracking Sheet: https://docs.google.com/spreadsheets/d/1HySMR4TQFbC-u6_lC-aDMA0V5Et1HVv64OIh9OEyVeI/edit
 - Live (8): npm, PyPI, crates.io, pub.dev, RubyGems, Docker Hub, Hugging Face Space, ClawHub
-- GitHub: https://github.com/nbkdevs/drying-time-estimator is live (5:59 PM PKT). Also live: https://github.com/nbkdevs/slab-leak-detector (7:59 PM PKT) and https://github.com/nbkdevs/structural-drying-calculator (8:04 PM PKT). Still missing: water-damage-repair-cost, burst-pipe-assistant
+- GitHub: https://github.com/nbkdevs/drying-time-estimator is live (5:59 PM PKT). Also live: https://github.com/nbkdevs/slab-leak-detector (7:59 PM PKT) and https://github.com/nbkdevs/structural-drying-calculator (8:04 PM PKT). Also live since Dec 29, 2026: https://github.com/nbkdevs/water-damage-repair-cost (10:02 AM PKT, tag v1.0.0) and https://github.com/nbkdevs/burst-pipe-assistant (10:07 AM PKT). All 5 GitHub repos are live.
 - Browser Kits: prepared locally; see the site's browser-kits INDEX.md
 
 ## Auto-mirrors (site link verified)
@@ -30,6 +30,8 @@
 - **GitLab** — https://gitlab.com/nbkdevs/drying-time-estimator — Live -> https://waterdamagecoppelltx.com/
 - **GitHub** — https://github.com/nbkdevs/slab-leak-detector — Live -> https://waterdamagecoppelltx.com/
 - **GitHub** — https://github.com/nbkdevs/structural-drying-calculator — Live -> https://waterdamagecoppelltx.com/service/structural-drying/
+- **GitHub** — https://github.com/nbkdevs/water-damage-repair-cost — Live (tag v1.0.0) -> https://waterdamagecoppelltx.com/pricing/
+- **GitHub** — https://github.com/nbkdevs/burst-pipe-assistant — Live -> https://waterdamagecoppelltx.com/
 
 ## Skipped
 - **Chrome Web Store theme** — Skipped. Skipped; Chrome themes are not relevant enough

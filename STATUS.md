@@ -33,6 +33,8 @@
 - **GitHub** — https://github.com/nbkdevs/structural-drying-calculator — Live -> https://waterdamagecoppelltx.com/service/structural-drying/
 - **GitHub** — https://github.com/nbkdevs/water-damage-repair-cost — Live (tag v1.0.0) -> https://waterdamagecoppelltx.com/pricing/
 - **GitHub** — https://github.com/nbkdevs/burst-pipe-assistant — Live -> https://waterdamagecoppelltx.com/
+- **VS Code Marketplace** — https://marketplace.visualstudio.com/items?itemName=nbkdevs.structural-drying-calculator — Live -> https://waterdamagecoppelltx.com/service/structural-drying/
+- **SourceForge** — https://sourceforge.net/projects/water-damage-repair-cost/ — Live -> https://waterdamagecoppelltx.com/pricing/
 
 ## Skipped
 - **Chrome Web Store theme** — Skipped. Skipped; Chrome themes are not relevant enough

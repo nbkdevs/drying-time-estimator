@@ -19,9 +19,6 @@
 
 ## Pending Review
 - **Firefox Add-ons** — https://addons.mozilla.org/en-US/firefox/addon/slab-leak-detector-meter-test/ — Pending Review. Homepage and support set to site homepage.
-- **Product Hunt** — https://www.producthunt.com/products/water-damage-drying-time-estimator — Pending Review. Scheduled for Dec 30, 2026 at 1:01 PM PKT.
-- **Edge Add-ons** — https://microsoftedge.microsoft.com/addons/detail/mgkdipkeclinbeinahnceoglkhbglbnc — Pending Review. Privacy link to /privacy/; public URL works after approval
-- **Amazon Appstore** — Under-Slab Leak Test — Pending Review (no ASIN yet); website https://waterdamagecoppelltx.com/, privacy /privacy/
 
 ## Newly live
 - **Packagist** — https://packagist.org/packages/coppellwater/water-damage-repair-cost — Live -> https://waterdamagecoppelltx.com/pricing/
@@ -35,6 +32,9 @@
 - **GitHub** — https://github.com/nbkdevs/burst-pipe-assistant — Live -> https://waterdamagecoppelltx.com/
 - **VS Code Marketplace** — https://marketplace.visualstudio.com/items?itemName=nbkdevs.structural-drying-calculator — Live -> https://waterdamagecoppelltx.com/service/structural-drying/
 - **SourceForge** — https://sourceforge.net/projects/water-damage-repair-cost/ — Live -> https://waterdamagecoppelltx.com/pricing/
+- **Edge Add-ons** — https://microsoftedge.microsoft.com/addons/detail/mgkdipkeclinbeinahnceoglkhbglbnc — Live (verified Dec 31, 2026). Privacy link to /privacy/.
+- **Product Hunt** — https://www.producthunt.com/products/water-damage-drying-time-estimator — Live (verified Dec 31, 2026).
+- **Amazon Appstore** — Under-Slab Leak Test — https://www.amazon.com/dp/B0HY3MKV59 — Live (verified Dec 31, 2026). -> https://waterdamagecoppelltx.com/
 
 ## Skipped
 - **Chrome Web Store theme** — Skipped. Skipped; Chrome themes are not relevant enough
